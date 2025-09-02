@@ -1,0 +1,27 @@
+.h{
+    color: blue;
+}
+
+
+
+.flex{
+    display: flex;
+    gap: 30px;
+    align-content: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr; 
+}
+
+.flextext{
+    display: flex;
+    column-gap: 20px;
+}
+.text{
+    align-content:flex-start;
+}
+.c{
+    color: aqua;
+    
+}
